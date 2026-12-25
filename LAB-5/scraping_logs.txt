@@ -1,0 +1,9 @@
+-----TAKEN FROM GPT-----
+
+INFO: Scraping started
+INFO: Connection successful
+TIMEOUT: Request failed from 192.168.1.10
+INFO: Data received
+TIMEOUT: Request failed from 10.0.0.5
+TIMEOUT: Request failed from 192.168.1.10
+INFO: Scraping completed

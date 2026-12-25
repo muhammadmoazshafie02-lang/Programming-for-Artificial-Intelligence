@@ -1,0 +1,4 @@
+Artificial Intelligence is changing the world.
+Python is a popular programming language.
+Machine Learning helps computers learn from data.
+FAST University offers many computer science courses.
